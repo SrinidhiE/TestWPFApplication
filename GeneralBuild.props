@@ -1,0 +1,27 @@
+<Project>
+
+  <!--
+    Shared build properties for all projects in this repository.
+    Centralizes assembly/package metadata so it is defined once and
+    consumed consistently by MSBuild and GitHub Actions workflows.
+  -->
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <InformationalVersion>1.0.0</InformationalVersion>
+
+    <Product>Test WPF Application</Product>
+    <Description>A basic WPF application used to test a GitHub Actions CI/CD pipeline.</Description>
+    <Company>SrinidhiE</Company>
+    <Authors>SrinidhiE</Authors>
+    <Copyright>Copyright (c) $([System.DateTime]::Now.Year) SrinidhiE</Copyright>
+
+    <RepositoryUrl>https://github.com/SrinidhiE/TestWPFApplication</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/SrinidhiE/TestWPFApplication</PackageProjectUrl>
+
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+</Project>
