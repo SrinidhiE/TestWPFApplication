@@ -1,2 +1,2 @@
-# VMFluxPlugins
-The VM Flux Plugins repository
+# Test WPF App
+The project to test CI CD using GitHub Actions.
